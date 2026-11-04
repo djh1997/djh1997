@@ -12,6 +12,10 @@ function BuildBingo(){
 
   var form = document.getElementById("frm1");
   var input = form.elements.input.value.trim();
+  var bingo_central = form.elements.bingo_central.value.trim().replace(/\n/g,"<p>");
+  if (bingo_central===''){
+    bingo_central='Beach<p>&#x1F3D6<p>Bingo';
+  }
   var output = document.getElementById("output");
   var inputs = input.split(/,/).filter(Boolean);
   var DefaultList = DefaultListText.split(/,/).filter(Boolean)
@@ -23,7 +27,7 @@ function BuildBingo(){
     BingoTable += '<tr>';
     for (var x = 0; x < 5; x++) {
       if (i === 2 && x === 2) {
-        BingoTable += '<td>Beach<p>&#x1F3D6<p>Bingo</td>';
+        BingoTable += '<td>'+bingo_central+'</td>';
         continue;
       }
       BingoTable += '<td>' + PopRandElm(inputs) + '</td>';

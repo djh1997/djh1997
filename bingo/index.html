@@ -17,10 +17,14 @@ tr, td {
 </style>
 <script src="bingo.js">
 </script>
+<p id="output"></p>
+<div style="break-after:page"></div>
 <form id="frm1">
-  Additions: <input type="text" name="input" value="Bucket hat, Sand castle">
+Additions:<br><input type="text" name="input" value="Bucket hat, Sand castle"><br>
+Change center tile:<br><textarea name="bingo_central" rows="3" placeholder="Beach
+&#x1F3D6
+Bingo
+"></textarea>
 </form> 
 <button onclick="BuildBingo()">Generate</button>
 <button onclick="CopyList()">copy default list</button>
-<div style="break-after:page"></div>
-<p id="output"></p>
