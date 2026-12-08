@@ -23,7 +23,7 @@ function BuildBingo(){
   }
   var output = document.getElementById("output");
   var inputs = input.split(/,/).filter(Boolean);
-  var DefaultList = DefaultListText.split(/,/).filter(Boolean)
+  var DefaultList = atob(DefaultListText).split(/,/).filter(Boolean)
   while (inputs.length < 24){
     inputs = inputs.concat(PopRandElm(DefaultList));
   }
