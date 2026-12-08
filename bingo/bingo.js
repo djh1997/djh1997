@@ -13,9 +13,13 @@ function BuildBingo(){
 
   var form = document.getElementById("frm1");
   var input = form.elements.input.value.trim();
+  var list = form.elements.list.value.trim();
   var bingo_central = form.elements.bingo_central.value.trim().replace(/\n/g,"<p>");
   if (bingo_central===''){
     bingo_central='Beach<p>&#x1F3D6<p>Bingo';
+  }
+  if (list=="ofcom"){
+    bingo_central='Political<p>Correctness<p>Bingo'
   }
   var output = document.getElementById("output");
   var inputs = input.split(/,/).filter(Boolean);
